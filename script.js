@@ -6,7 +6,7 @@ const resultadoDiv = document.getElementById('resultado');
 formulario.addEventListener('submit', function(event) {
     // Evita que a página recarregue ao enviar o formulário
     event.preventDefault();
-
+// Comentário esquecido
     // Capturando os valores dos inputs e convertendo para os tipos corretos
     const nome = document.getElementById('nome').value;
     const idade = parseInt(document.getElementById('idade').value);
